@@ -1,0 +1,7 @@
+"design","measure","benchmark_response_rate","target","simulated_probability","exact_probability","simulated_percent","exact_percent","meets_target_exact"
+"Optimal","Type I error",0.2,0.1,0.102,0.0964549372352191,10.2,9.64549372352191,TRUE
+"Optimal","Power",0.35,0.8,0.8043,0.800089286517038,80.43,80.0089286517038,TRUE
+"Minimax","Type I error",0.2,0.1,0.0944,0.0958867899563258,9.44,9.58867899563258,TRUE
+"Minimax","Power",0.35,0.8,0.7983,0.804400826549342,79.83,80.4400826549342,TRUE
+"Fixed sample (Part I)","Type I error",0.2,0.1,NA,0.0607220796319496,NA,6.07220796319496,TRUE
+"Fixed sample (Part I)","Power",0.35,0.8,NA,0.812223009719441,NA,81.2223009719441,TRUE

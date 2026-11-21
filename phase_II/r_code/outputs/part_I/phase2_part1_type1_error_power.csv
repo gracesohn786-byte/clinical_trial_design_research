@@ -1,0 +1,3 @@
+"measure","benchmark_response_rate","simulated_probability","theoretical_probability","target","simulated_percent","theoretical_percent","meets_target"
+"Type I error",0.2,0.0618,0.0607220796319496,0.1,6.18,6.07220796319496,TRUE
+"Power",0.35,0.8167,0.812223009719441,0.8,81.67,81.2223009719441,TRUE

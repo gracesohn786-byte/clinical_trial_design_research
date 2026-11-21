@@ -12,7 +12,7 @@ from data_loader import (
     pcs_table,
 )
 
-st.title("Phase I dosage selection")
+st.title("Clinical trial design publication")
 st.caption(
     "Statistical methods across the clinical drug-development lifecycle · "
     "Honors thesis presentation"
@@ -20,11 +20,12 @@ st.caption(
 
 st.markdown(
     """
-This Streamlit app publishes the **Phase I** portion of an interdisciplinary honors
-thesis on statistical and data-science methods across clinical trials. The broader
-project uses a panitumumab / metastatic colorectal cancer (mCRC) case study to ask
-how methods for dose selection, efficacy evaluation, and subgroup generalization
-can be integrated across development phases.
+This Streamlit app publishes **Phase I** (dosage selection) and **Phase II**
+(efficacy go/no-go designs) from an interdisciplinary honors thesis on statistical
+and data-science methods across clinical trials. The broader project uses a
+panitumumab / metastatic colorectal cancer (mCRC) case study to ask how methods for
+dose selection, efficacy evaluation, and subgroup generalization can be integrated
+across development phases.
 """
 )
 
@@ -48,10 +49,10 @@ with c1:
     )
 with c2:
     st.markdown("**Phase II — Efficacy / go–no-go**")
-    st.warning("In progress", icon=":material/pending:")
+    st.success("Complete", icon=":material/check_circle:")
     st.write(
-        "Fixed-sample objective response rate (ORR) Monte Carlo simulation and "
-        "Simon’s two-stage designs (drafted in the written report; not in this app yet)."
+        "Fixed-sample ORR Monte Carlo, Simon Optimal/Minimax two-stage designs, "
+        "and a head-to-head design comparison (10,000 trials per true response rate)."
     )
 with c3:
     st.markdown("**Phase III — Real trial data**")
@@ -80,10 +81,14 @@ with st.container(horizontal=True):
 st.subheader("What you will see in this app")
 st.markdown(
     """
-1. **Simulation settings** — design procedure, PCS definition, three toxicity scenarios, and why BOIN is also run at Nmax = 21.
-2. **3+3 & BOIN designs** — escalation rules, overdose control, and final MTD selection.
-3. **R vs Python timing** — validation-oriented runtime comparison for the same 10,000-trial jobs.
-4. **Simulation results** — PCS and selected-dose distributions by scenario, including the fair Nmax = 21 comparison, plus the preliminary 1,000-trial dry run.
+**Phase I**
+1. Simulation settings, 3+3 & BOIN design rules, R vs Python timing, and PCS / dose-selection results.
+
+**Phase II**
+1. Shared efficacy-design parameters (p₀, p₁, α, power).
+2. Part I — fixed-sample ORR sampling distribution and go/no-go performance.
+3. Part II — Simon Optimal and Minimax designs with early stopping and E(N).
+4. Part III — Fixed vs Simon comparison and practical takeaways.
 """
 )
 

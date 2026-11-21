@@ -1,6 +1,6 @@
-# Phase I dosage selection (Streamlit)
+# Clinical trial design publication (Streamlit)
 
-Slim deploy bundle for the Phase I clinical-trial design presentation.
+Slim deploy bundle for Phase I dosage-selection and Phase II efficacy go/no-go presentation pages.
 
 ## Run locally
 
