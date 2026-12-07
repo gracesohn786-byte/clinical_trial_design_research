@@ -22,7 +22,7 @@ st.markdown(
     """
 This project dashboard presents **Phase I** (dosage selection) and **Phase II**
 (efficacy go/no-go designs) from an interdisciplinary honors thesis on statistical
-and data-science methods across clinical trials. The broader project uses a
+and data-science methods across clinical trials. A planned analysis in **Phase III** uses a
 panitumumab / metastatic colorectal cancer (mCRC) case study to ask how methods for
 dose selection, efficacy evaluation, and subgroup generalization can be integrated
 across development phases.
