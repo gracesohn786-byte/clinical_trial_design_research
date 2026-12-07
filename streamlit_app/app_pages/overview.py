@@ -20,7 +20,7 @@ st.caption(
 
 st.markdown(
     """
-This Streamlit app publishes **Phase I** (dosage selection) and **Phase II**
+This project dashboard presents **Phase I** (dosage selection) and **Phase II**
 (efficacy go/no-go designs) from an interdisciplinary honors thesis on statistical
 and data-science methods across clinical trials. The broader project uses a
 panitumumab / metastatic colorectal cancer (mCRC) case study to ask how methods for
